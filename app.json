@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "ToolBooksTracker",
+    "scheme": "toolbooks",
+    "slug": "ToolBooksTracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.toolbooks"
+    },
+    "android": {
+      "package": "com.yourname.toolbooks",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-status-bar",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "ToolBooks uses the camera to take photos of your items."
+        }
+      ],
+      "expo-router",
+      "expo-sqlite",
+      "expo-web-browser",
+      "expo-font"
+    ]
+  }
+}

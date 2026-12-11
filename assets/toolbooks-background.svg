@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice" role="img" aria-label="ToolBooks">
+  <title>ToolBooks background</title>
+  <rect width="390" height="844" fill="#000000"/>
+
+  <!-- Mark: stack of books with a wrench resting on top -->
+  <g transform="translate(167 672)">
+    <rect x="0" y="30" width="56" height="12" rx="3" fill="#F83758"/>
+    <rect x="5" y="17" width="46" height="12" rx="3" fill="#F83758" opacity="0.65"/>
+    <rect x="6" y="34" width="3" height="4" fill="#FFFFFF"/>
+    <rect x="47" y="34" width="3" height="4" fill="#FFFFFF"/>
+    <g transform="rotate(-8 28 9)">
+      <rect x="8" y="6.5" width="36" height="5" rx="2.5" fill="#D9D9D9"/>
+      <path d="M44 1.5a7.500 7.500 0 1 0 0 15l-1-4.500h6v-6h-6z" fill="#D9D9D9" transform="translate(-1 0)"/>
+    </g>
+  </g>
+
+  <!-- Company name -->
+  <text x="195" y="752" text-anchor="middle" font-family="-apple-system, 'SF Pro Display', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5" fill="#22C55E">Tool<tspan fill="#F83758">Books</tspan></text>
+</svg>

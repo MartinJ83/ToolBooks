@@ -1,0 +1,88 @@
+{
+  "users": [
+    {"id": "u1", "email": "email@example.com", "name": "Martin Johansson", "address": "Testvägen 23", "phoneNumber": "0701234567"},
+    {"id": "u2", "email": "martin@martin.com", "name": "Martin Test", "address": "", "phoneNumber": ""},
+    {"id": "u3", "email": "anna@example.com", "name": "Anna Svensson", "address": "Storgatan 4", "phoneNumber": "0739876543"},
+    {"id": "u4", "email": "erik@example.com", "name": "Erik Lund", "address": "Storgatan 8", "phoneNumber": "0761112233"},
+    {"id": "u5", "email": "sara@example.com", "name": "Sara Karlsson", "address": "Lillgatan 2", "phoneNumber": "0705556677"}
+  ],
+
+  "items": [
+    {"id": "i1", "ownerId": "u1", "category": "book", "name": "En fest för livet", "imageUrls": [], "addedAt": "2026-01-04", "details": {"author": "Ernest Hemingway", "isbn": null}},
+    {"id": "i2", "ownerId": "u1", "category": "tool", "name": "Borrmaskin", "imageUrls": ["https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Bosch_PSB_550_RE_drill.JPG/500px-Bosch_PSB_550_RE_drill.JPG"], "addedAt": "2026-11-09", "details": {"brand": "Bosch", "model": "PSB 500 RE", "condition": "good"}},
+    {"id": "i3", "ownerId": "u1", "category": "clothes", "name": "Barnkläder", "imageUrls": [], "addedAt": "2026-11-12", "details": {"brand": "Newbie", "size": "92", "condition": "new with price tag"}},
+    {"id": "i4", "ownerId": "u3", "category": "tool", "name": "Skruvdragare", "imageUrls": [], "addedAt": "2026-11-01", "details": {"brand": "Makita", "model": "DF333D", "condition": "good"}},
+    {"id": "i5", "ownerId": "u4", "category": "tool", "name": "Häcksax", "imageUrls": [], "addedAt": "2026-10-15", "details": {"brand": "Gardena", "model": "EasyCut", "condition": "worn"}},
+    {"id": "i6", "ownerId": "u4", "category": "book", "name": "Svampboken", "imageUrls": [], "addedAt": "2026-09-30", "details": {"author": "Pelle Holmberg", "isbn": null}},
+    {"id": "i7", "ownerId": "u5", "category": "clothes", "name": "Regnjacka", "imageUrls": [], "addedAt": "2026-11-05", "details": {"brand": "Didriksons", "size": "M", "condition": "good"}},
+    {"id": "i8", "ownerId": "u1", "category": "tool", "name": "Stege", "imageUrls": [], "addedAt": "2026-08-20", "details": {"brand": "Biltema", "model": "3-delad 3x8", "condition": "good"}},
+    {"id": "i9", "ownerId": "u1", "category": "book", "name": "Hundraåringen som klev ut genom fönstret och försvann", "imageUrls": [], "addedAt": "2026-09-02", "details": {"author": "Jonas Jonasson", "isbn": null}},
+    {"id": "i10", "ownerId": "u2", "category": "book", "name": "Sapiens", "imageUrls": [], "addedAt": "2026-07-14", "details": {"author": "Yuval Noah Harari", "isbn": null}},
+    {"id": "i11", "ownerId": "u2", "category": "tool", "name": "Cykelpump", "imageUrls": [], "addedAt": "2026-10-03", "details": {"brand": "SKS", "model": "Rennkompressor", "condition": "good"}},
+    {"id": "i12", "ownerId": "u2", "category": "clothes", "name": "Skidjacka", "imageUrls": [], "addedAt": "2026-10-21", "details": {"brand": "Peak Performance", "size": "L", "condition": "worn"}},
+    {"id": "i13", "ownerId": "u2", "category": "book", "name": "Pippi Långstrump", "imageUrls": [], "addedAt": "2026-06-30", "details": {"author": "Astrid Lindgren", "isbn": null}},
+    {"id": "i14", "ownerId": "u3", "category": "book", "name": "Bröderna Lejonhjärta", "imageUrls": [], "addedAt": "2026-08-11", "details": {"author": "Astrid Lindgren", "isbn": null}},
+    {"id": "i15", "ownerId": "u3", "category": "tool", "name": "Tigersåg", "imageUrls": [], "addedAt": "2026-07-25", "details": {"brand": "DeWalt", "model": "DCS367", "condition": "good"}},
+    {"id": "i16", "ownerId": "u3", "category": "clothes", "name": "Balklänning", "imageUrls": [], "addedAt": "2026-11-18", "details": {"brand": "Filippa K", "size": "38", "condition": "new"}},
+    {"id": "i17", "ownerId": "u4", "category": "tool", "name": "Högtryckstvätt", "imageUrls": [], "addedAt": "2026-09-12", "details": {"brand": "Kärcher", "model": "K4", "condition": "good"}},
+    {"id": "i18", "ownerId": "u4", "category": "clothes", "name": "Fotbollsskor", "imageUrls": [], "addedAt": "2026-10-28", "details": {"brand": "Adidas", "size": "43", "condition": "worn"}},
+    {"id": "i19", "ownerId": "u5", "category": "book", "name": "5 ingredienser", "imageUrls": [], "addedAt": "2026-09-08", "details": {"author": "Jamie Oliver", "isbn": null}},
+    {"id": "i20", "ownerId": "u5", "category": "tool", "name": "Symaskin", "imageUrls": [], "addedAt": "2026-10-10", "details": {"brand": "Husqvarna", "model": "Viking E10", "condition": "good"}},
+    {"id": "i21", "ownerId": "u5", "category": "tool", "name": "Slipmaskin", "imageUrls": [], "addedAt": "2026-11-22", "details": {"brand": "Bosch", "model": "PEX 220 A", "condition": "new"}}
+  ],
+
+  "loans": [
+    {"id": "l1", "itemId": "i1", "borrowerId": "u2", "loanedAt": "2026-10-20", "dueAt": "2026-11-20", "returnedAt": null},
+    {"id": "l2", "itemId": "i5", "borrowerId": "u3", "loanedAt": "2026-11-25", "dueAt": "2026-12-09", "returnedAt": null},
+    {"id": "l3", "itemId": "i2", "borrowerId": "u5", "loanedAt": "2026-12-01", "dueAt": "2026-12-15", "returnedAt": null},
+    {"id": "l4", "itemId": "i10", "borrowerId": "u1", "loanedAt": "2026-11-01", "dueAt": "2026-11-15", "returnedAt": "2026-11-14"},
+    {"id": "l5", "itemId": "i11", "borrowerId": "u4", "loanedAt": "2026-11-28", "dueAt": "2026-12-12", "returnedAt": null},
+    {"id": "l6", "itemId": "i14", "borrowerId": "u1", "loanedAt": "2026-11-10", "dueAt": "2026-11-24", "returnedAt": null},
+    {"id": "l7", "itemId": "i17", "borrowerId": "u1", "loanedAt": "2026-11-22", "dueAt": "2026-12-06", "returnedAt": null, "returnReportedAt": "2026-12-06"},
+    {"id": "l8", "itemId": "i19", "borrowerId": "u2", "loanedAt": "2026-10-01", "dueAt": "2026-10-15", "returnedAt": "2026-10-14"},
+    {"id": "l9", "itemId": "i15", "borrowerId": "u4", "loanedAt": "2026-09-10", "dueAt": "2026-09-24", "returnedAt": "2026-09-25"},
+    {"id": "l10", "itemId": "i20", "borrowerId": "u3", "loanedAt": "2026-11-30", "dueAt": "2026-12-14", "returnedAt": null},
+    {"id": "l11", "itemId": "i8", "borrowerId": "u4", "loanedAt": "2026-10-05", "dueAt": "2026-10-19", "returnedAt": "2026-10-18"},
+    {"id": "l12", "itemId": "i18", "borrowerId": "u2", "loanedAt": "2026-11-15", "dueAt": "2026-11-29", "returnedAt": null},
+    {"id": "l13", "itemId": "i13", "borrowerId": "u3", "loanedAt": "2026-10-20", "dueAt": "2026-11-03", "returnedAt": "2026-11-02"}
+  ],
+
+  "loanRequests": [
+    {"id": "r1", "itemId": "i2", "requesterId": "u2", "requestedAt": "2026-11-09", "status": "pending", "message": "Kan jag låna den i helgen?"},
+    {"id": "r2", "itemId": "i4", "requesterId": "u1", "requestedAt": "2026-12-04", "status": "pending", "message": "Behöver sätta upp hyllor på lördag."},
+    {"id": "r3", "itemId": "i16", "requesterId": "u5", "requestedAt": "2026-12-05", "status": "pending", "message": "Får jag låna den till nyårsfesten?"},
+    {"id": "r4", "itemId": "i9", "requesterId": "u3", "requestedAt": "2026-12-03", "status": "pending"},
+    {"id": "r5", "itemId": "i21", "requesterId": "u4", "requestedAt": "2026-12-06", "status": "pending", "message": "Ska slipa altanen innan vintern."},
+    {"id": "r6", "itemId": "i7", "requesterId": "u2", "requestedAt": "2026-11-12", "status": "declined", "message": "Ska på festival i helgen."},
+    {"id": "r7", "itemId": "i3", "requesterId": "u5", "requestedAt": "2026-11-20", "status": "declined"},
+    {"id": "r8", "itemId": "i12", "requesterId": "u1", "requestedAt": "2026-12-02", "status": "pending", "message": "Ska till fjällen i februari."},
+    {"id": "r9", "itemId": "i6", "requesterId": "u5", "requestedAt": "2026-12-01", "status": "pending", "message": "Svampsäsongen är slut, men jag vill läsa på!"},
+    {"id": "r10", "itemId": "i2", "requesterId": "u5", "requestedAt": "2026-11-30", "status": "accepted"},
+    {"id": "r11", "itemId": "i11", "requesterId": "u4", "requestedAt": "2026-11-27", "status": "accepted", "message": "Punktering på cykeln."},
+    {"id": "r12", "itemId": "i20", "requesterId": "u3", "requestedAt": "2026-11-29", "status": "accepted"},
+    {"id": "r13", "itemId": "i17", "requesterId": "u1", "requestedAt": "2026-11-21", "status": "accepted", "message": "Ska tvätta altanen."}
+  ],
+
+  "groups": [
+    {"id": "g1", "name": "Neighbours", "icon": "home", "createdBy": "u3", "createdAt": "2026-11-02"},
+    {"id": "g2", "name": "Family", "icon": "heart", "createdBy": "u1", "createdAt": "2026-11-10"},
+    {"id": "g3", "name": "Book club", "icon": "school", "createdBy": "u5", "createdAt": "2026-11-15"},
+    {"id": "g4", "name": "Football team", "icon": "football", "createdBy": "u4", "createdAt": "2026-11-20"}
+  ],
+
+  "groupMembers": [
+    {"groupId": "g1", "userId": "u3", "role": "admin"},
+    {"groupId": "g1", "userId": "u1", "role": "member"},
+    {"groupId": "g1", "userId": "u4", "role": "member"},
+    {"groupId": "g1", "userId": "u5", "role": "member"},
+    {"groupId": "g2", "userId": "u1", "role": "admin"},
+    {"groupId": "g2", "userId": "u2", "role": "member"},
+    {"groupId": "g3", "userId": "u5", "role": "admin"},
+    {"groupId": "g3", "userId": "u1", "role": "member"},
+    {"groupId": "g3", "userId": "u2", "role": "member"},
+    {"groupId": "g3", "userId": "u3", "role": "member"},
+    {"groupId": "g4", "userId": "u4", "role": "admin"},
+    {"groupId": "g4", "userId": "u2", "role": "member"},
+    {"groupId": "g4", "userId": "u5", "role": "member"}
+  ]
+}
